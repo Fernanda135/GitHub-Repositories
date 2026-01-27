@@ -1,15 +1,17 @@
-# GitHub Repos Finder
+# GitHub Repository Explorer
 
-Aplicação simples para buscar e listar os repositórios públicos de um usuário no **GitHub**, com alternância entre **tema claro e escuro** inspirado no visual oficial da plataforma.
+Aplicação front-end desenvolvida para **consumir a API pública do GitHub** e permitir a busca e visualização de repositórios de usuários de forma clara e organizada.
 
 ---
 
 ## Funcionalidades
 
 -  Buscar repositórios públicos de qualquer usuário do GitHub  
--  Exibir nome e descrição de cada repositório, com link direto  
--  Alternância de tema (Dark/Light Mode)  
--  Estilo inspirado na paleta de cores oficial do GitHub
+- Exibir informações como:
+  - Nome do repositório
+  - Descrição
+  - Link direto para o GitHub 
+-  Alternância de tema (Dark/Light Mode)
 
 ---
 
@@ -18,15 +20,11 @@ Aplicação simples para buscar e listar os repositórios públicos de um usuár
 - **HTML5**  
 - **CSS3**  
 - **JavaScript**  
-- **Fetch API** para requisições REST 
+- **GitHub REST API**
 
 ---
 
----
+## Referência
 
-## API Utilizada
-
-A aplicação consome a GitHub REST API:
-   ```
-   GET https://api.github.com/users/{username}/repos
-   ```
+- GitHub REST API  
+  https://docs.github.com/en/rest
